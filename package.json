@@ -1,6 +1,6 @@
 {
   "name": "botcall-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "MCP server for botcall — phone numbers for AI agents",
   "type": "module",
   "bin": {
@@ -30,6 +30,7 @@
     "@types/node": "^22.0.0",
     "typescript": "^5.6.0"
   },
+  "mcpName": "io.github.danecodes/botcall-mcp",
   "engines": {
     "node": ">=18.0.0"
   }
